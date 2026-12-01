@@ -1,6 +1,15 @@
-"""A small class project about how people get to Cal Poly Humboldt.
+"""
+Humboldt Commute Dashboard (DRAFT v0.2)
 
-Run it with: streamlit run app.py
+Built from the class templates:
+  - streamlit_app.py  -> radio buttons with index=None + if/elif branching
+  - simple-app.py     -> pandas DataFrame + plotly chart
+
+Pages: Home, Transportation Info, Take the Survey, Explore Data, Useful Links
+Everything marked TODO is a placeholder to replace once the design is settled.
+
+Run with:  py -m streamlit run draft_dash.py
+    - make sure you are in the Project_2 folder, or adjust the path to draft_dash.py
 """
 
 import pandas as pd
@@ -217,6 +226,54 @@ KNOWLEDGE = [
     "I've used it!",
 ]
 
+def show_summary(r):
+    """Show a submitted survey response in a readable format."""
+
+    def val(x):
+        return x if x is not None else "N/A"
+
+    st.subheader("Your survey response summary")
+    st.markdown(
+        f"- **Where do you live?** {val(r['housing'])}\n"
+        f"- **Days per week commuting:** {val(r['days_per_week'])}\n"
+        f"- **Weeks per year on campus:** {val(r['weeks'])}\n"
+        f"- **Commuting from:** {val(r['city'])}, {val(r['zip'])}\n"
+
+    )
+
+    if r["mode_mix"]:
+        st.markdown("**How you get to campus:**")
+        mix_df = pd.DataFrame(
+            {"Mode": list(r["mode_mix"].keys()),
+             "Percent of trips": list(r["mode_mix"].values())}
+        )
+        st.table(mix_df.set_index("Mode"))
+
+
+    #show follow-up questions based on previous answers/ if they answered
+    if r["vehicle"]:
+        st.markdown(f"- **Vehicle type:** {val(r['vehicle'])}")
+    if r["ev_offcampus_charging"]:
+        st.markdown(f"- **EV off-campus charging:** {val(r['ev_offcampus_charging'])}")
+    if r["bike_type"]:
+        st.markdown(f"- **Bike type:** {val(r['bike_type'])}")
+
+    st.markdown(
+        f"- **Backup mode:** {val(r['backup_mode'])}\n"
+        f"- **What keeps you from using that mode more often?** {val(r['barrier'])}"
+    )
+
+    st.markdown("**Transportation resources**")
+    res_df = pd.DataFrame(
+        {"Resource": list(r["resources"].keys()),
+         "Knowledge": list(r["resources"].values())}
+    )
+
+    st.table(res_df.set_index("Resource"))
+
+    if r["comment"]:
+        st.markdown(f"- **Your comment**")
+        st.info(r["comment"])
 
 def render_survey():
     st.title("Take the Survey")
@@ -339,7 +396,7 @@ def render_survey():
                 "zip": zip_code, "resources": resource_answers, "comment": comment,
             }
             st.success("Thanks! Here is what we recorded (TODO: save to a real database).")
-            st.json(st.session_state["last_response"])
+        show_summary(st.session_state["last_response"])
 
     # Optional: quick chart of the answer they just gave, like the template's plot
     if mix and total == 100:
