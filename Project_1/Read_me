@@ -4,7 +4,7 @@ Members: Jimmy Wee Sit, Strawberry Orr, Chase Ervin, Roxylynn Roach
 - Environmental impact:
     - https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf
         - the US Environmental Protection Agency developed a calculator to estimate emissions based of waste
-        - using their metric weights i developed a more generalized formula for calculating CO2 emissions (table 9)
+        - using their metric weights I developed a more generalized formula for calculating CO2 emissions (table 9)
             - emissions are given in metric tons/short tons. this isn't useful for us. to convert to lbs: multiply evert metric weight by 2204.62/2000 = 1.10231
         - 0.0220462(mixed plastic lbs) x 1.10231(cardboard lbs) x 0.9870559(mixed paper lbs) x 0.7495708(food waste lbs) x 0.0220462 (metal lbs) 
         x 0.0220462(glass lbs)
@@ -22,9 +22,9 @@ Members: Jimmy Wee Sit, Strawberry Orr, Chase Ervin, Roxylynn Roach
                 - mixed recycling : $153.79 per ton
                     - https://www.hwma.net/files/d2277ee74/HWMA%2BAgenda%2Band%2BPacket%2B07102025.pdf (table 9)
                 - Worm guy compost rate: unknown
-                    - best estimate I have is a mention of a $14000 contract with the Worm Guy + $80 to Recology per hual. 
+                    - best estimate I have is a mention of a $14000 contract with the Worm Guy + $80 to Recology per haul from 2017. 
                     - https://thelumberjack.org/category/sections/news/page/43/?page=15& (ctrl + f "worm")
-            - Assumptions: CPH is currently contracted with HWMA. The mixed recycling rate is from last year (2025-26), not the current year, so it isnt wholly accurate.
+            - Assumptions: CPH is currently contracted with HWMA. The mixed recycling rate is from last year (2025-26), not the current year, so it isn't wholly accurate.
     - in total, economic impact is measured as:
-        - 194.08(solid waste in tons) + 153.79(mixed recylcing in tons) + unknown (compost in tons)
+        - 0.09704(solid waste in lbs) + 0.076895(mixed recylcing in lbs) + unknown (compost in lbs)
         - we can at least claim that disposing of recycling in the landfill is more costly

@@ -79,24 +79,41 @@ This report will also provide reccommendations for the implementation and use of
 *Explain how you designed, evaluated, and tested the systems and analyses. Use language accessible to a nontechnical client; point interested readers to supporting files for technical detail.*
 
 Background research:
-campus goals, how far along they are, are they on track?
-how does this info help us in the project
+Cal Poly Humboldt is a member of the Post-Landfill Action Network (PLAN) and has been awarded with the bronze zero-waste certification as of 2023. The ultimate goal of the University is to achieve zero-waste by 2045 and has been working toward this goal through stepwise initative procedures:
+- Achieve a 50% below 2015 levels in waste production by 2030
+- Achieve a 80% below 2015 levels in waste production by 2040
+- Cal Poly Humboldt is a zero-waste campus by 2015
+Zero-Waste is defined as achieving a neutral balance between the amount of carbon emissions produced and the amount of carbon emissions offset. And according to an article released by the University, Cal Poly Humboldt has successfully reduced its waste production by 32% since the first Climate Action Plan (CAP) was released in 2017. This leaves the remaining 18% reduction to be achieved in fewer then 4 years. The article also claims that the University has successfully completed 58% of its action plan items outlined by the 2017 plan, leaving 42% of the action plan items to be completed in less then 4 years. This information is important to our project because it shows that the University is making progress toward its zero-waste goals, but there is still work to be done. Our data system will help the University accurately track its progress and evaluate the effectiveness of its interventions.
+
 
 Waste Audits:
-info on how, why, and how it helped
+Two waste audits were conducted in the campus library on separate days. The library was selected because it is used by many students and may reflect a broader range of the student population than a single classroom or lecture building.
+
+On each audit day, waste from the library’s landfill bins was collected and sorted into four categories: landfill, recycling, compost, and e-waste recycling. Each category was weighed and recorded to assess how much material had been placed in landfill bins despite belonging in another waste stream.
+
+The two audits provided snapshots of disposal practices on separate days and helped identify opportunities to improve waste sorting and reduce the amount of recyclable, compostable, or electronic material sent to the landfill. The data was also used to fill and test the two data storage prototypes (spreadsheet and relational database) developed for this project.
 
 In-person observations:
-what is the current state of waste management on campus, what is working well, what is not working well, and how it can be improved
-interviews with staff and students
+
+In-person observations and brief student interviews were also conducted in the library. Students were asked whether they knew how to dispose of specific items, such as a paper cup from the campus café, and whether the signage on waste receptacles clearly explained where items belonged. While most students were able to correctly identify the proper disposal method for common items, some students were unsure about less common items or expressed confusion about the signage. These observations and interviews provided additional context for the audit data and helped identify areas where improved signage or education could enhance waste sorting practices. Some more specific observations follow:
+
+- Several receptacles in the quiet-area stacks appeared outdated or out of compliance with the current campus standards, while other bins had missing or outdated signs. 
+
+- Students reported difficulty in determining how to dispose of certain items, and some expressed interest in basic waste training on the campus waste system. The campus hosts many students from a multitude of backgrounds and cultures, and some students may not be familiar with the waste sorting practices in Humboldt County.
+
+- An interesting proposal was suggested by a couple of students who suggested that the signage on bins can be improved by utilizing images of items sold in that area or commonly disposed of in that area. This would help students quickly identify where to dispose of their items and reduce confusion. A QR code could also be added to the signage that links to a webpage with more information about the campus waste system and how to properly sort items.
+
+- The observations also identified a need for more compost bins in places where students commonly eat and study, including the library and classrooms. State regulation requires that compost bins be available in all areas where food is sold or consumed, however many students on campus choose to eat in locations food is not sold or traditionally eaten, leading to a lack of compost bins in those areas.
 
 Brief over view of database and spreadsheet prototypes:
+Jimmy 
 how the two systems were designed, what they were designed to do, and how they are different
 how they are tested
 
 
 
 ## Client Data Requirements and Actual Audits
-
+CHASE
 *Describe the client's required fields: building, week, compost weight and volume, landfill weight and volume, recycling weight and volume, and comments. Specify units, data definitions, and how missing data are recorded. Identify any additional fields your team introduced and why. Explain the two landfill audits and one building audit collected for this project and any preparation of those data; do not invent or infer values.*
 
 Building:
@@ -114,7 +131,7 @@ Most common item:
 
 
 ## Spreadsheet and Relational Database Prototypes
-
+Jimmy
 *Introduce both storage approaches for a reader who has never used SQL: explain what a relational database is, how its linked tables differ from a spreadsheet, and why these differences might matter for campus audits. Describe the designs your team actually built, their required fields, and how audit records can be entered and summarized. Explain technical terms such as tables, keys, and relationships in plain language; include a diagram if useful. Link to the submitted spreadsheet and SQL files in the team GitHub repository.*
 
 sql database design:
@@ -126,7 +143,7 @@ how the spreadsheet was designed, what sheets were created, and why
 intended audience of spreadsheet: who will use it, what they will use it for, and how they will use it
 
 ## Validation and System Testing
-
+Roxy
 *Describe how you entered the two real landfill audits and one real building audit into both prototypes and tested them with substantial, clearly labeled synthetic audit records. Explain how the synthetic data were generated and what checks showed that each system stores records and produces accurate summaries. Choose additional checks that are useful for your design; you do not need to follow a prescribed test script.*
 
 
@@ -141,7 +158,7 @@ how are the two systems different, what are the advantages and disadvantages of 
 under what circumstances one might be better than the other
 
 ## Economic and Sustainability Metric Definitions
-
+CHASE
 *Define one economic metric and one sustainability metric using an explicit formula, units, and interpretation. Explain why each is important to campus decision-makers or students; identify which inputs come from the audit system versus campus documents, literature, or other outside estimates. State assumptions and uncertainty. These metrics do not have to be the outcome for the intervention analysis.*
 
 ## Simulation and Hypothesis Test for Intervention Evaluation
@@ -149,39 +166,39 @@ under what circumstances one might be better than the other
 *Define the outcome as compostable weight found in landfill divided by total audited landfill weight, before and after an intervention. Explain the meaningful change you want to detect, the upper bounds on Type I and Type II error rates, the sampling units, key assumptions, and how simulation determines the required audit effort. Describe the hypothesis test and decision rule you will use in a worked example with hypothetical before/after data. Weight is not a count of independent Bernoulli trials; explain why a standard two-proportion binomial test may not apply.*
 
 ## Special Focus: [Insert Topic]
-
+CHASE 
 *State your team's chosen question or opportunity, why the client might care, how you investigated it, and what independent deliverable you created. Point to the submitted artifact.*
 
 # Results
-
+Chase maybe
 *Present evidence, not only descriptions. Clearly label what comes from the three actual audits, from synthetic system-testing records, and from the separate statistical simulation. Use informative figures and tables and explain the implication of each.*
 
 ## Data Entry and Summary Using Actual Audits
-
+ROXY
 *Demonstrate that you entered the two landfill audits and one building audit into both prototypes. Present at least one useful summary calculated from these records, with units and an explanation of what it means to the client. You may choose the summary and how best to present it. Explain what three audits cannot establish; do not claim they demonstrate an intervention effect.*
 
 ## Synthetic Data Testing Results
-
+Jimmy
 *Report the amount of synthetic data used, how each prototype performed when you entered the records and produced a summary, and what you learned about system reliability or limitations. Include enough evidence to substantiate the results without prescribing a particular demonstration. Label synthetic results clearly so they cannot be mistaken for real campus observations.*
 
 ## Comparison and Storage Recommendation
-
+CHASE 
 *Compare the spreadsheet and relational database prototypes side by side, ideally using a concise table with your chosen criteria. Suggested dimensions include ease of use, data integrity, summaries and retrieval, scalability, maintenance, cost, staff skills, and intervention-analysis support. Explain the most important tradeoffs in ordinary language. Recommend a spreadsheet, database, hybrid, or phased approach and justify that decision for the client's resources and goals.*
 
 ## Economic and Sustainability Metrics: Examples
-
+CHASE
 *Demonstrate each metric with actual audit data when possible, or a clearly labeled hypothetical example otherwise. Present the calculated value, units, assumptions, source citations, and how campus staff or students might use it. Explain any data not currently available.*
 
 ## Audit Effort and Simulation Findings
-
+Jimmy 
 *Present the amount of auditing required under your assumptions, the meaningful difference to detect, and the simulated Type I error and power (or Type II error). Translate the result into practical advice about how many independent units and/or how much waste to audit. Explain how at least one important assumption changes the recommendation.*
 
 ## Worked Example: Evaluating an Intervention
-
+CHASE 
 *Invent a realistic intervention and use clearly labeled hypothetical before/after audit measurements to carry out the hypothesis test described in Methods. Show the compostable and total landfill weights, the before/after compostable fractions, the estimated change, and the test result (with a p-value or equivalent decision measure and uncertainty interval when appropriate). State whether the evidence supports a change and interpret the size of the change for campus decision-makers. Explain why an observed change, even if statistically significant, does not by itself establish that the intervention caused it. Ensure the test matches the sampling assumptions used in your simulation.*
 
 ## Special Focus Deliverable and Findings
-
+CHASE
 *Show the deliverable (or an appropriate preview and link) and summarize what was learned or produced. Explain how it could improve the system, its usefulness, or campus decision-making.*
 
 # Conclusion
@@ -191,15 +208,15 @@ under what circumstances one might be better than the other
 *Synthesize the evidence into a clear recommendation for the client's system, metrics, and future audit strategy. State what is ready to use and what requires further work.*
 
 ## Proposed Implementation Steps
-
+Roxy
 *Propose a realistic sequence of steps, including who would enter data, maintain the system, check data quality, and review results. Identify important decisions the client or management must make before adopting the solution.*
 
 ## Limitations and Future Work
-
+Roxy
 *Discuss limitations of three actual audits, synthetic testing, external metric estimates, and simulation assumptions. Identify practical next steps that could strengthen future intervention evaluation.*
 
 # References
-
+Chase
 *Provide full, consistent citations for the campus sustainability and zero-waste plans, published values used in the metrics, technical resources, and all other cited materials. Include working links or identifiers where available. Delete this instruction before submission.*
 
 <!--
@@ -256,5 +273,5 @@ individual submission. Each student provides their own role-matched peer feedbac
 -->
 
 # Acknowledgments {-}
-
+CHASE
 *Thank the students on the other team who reviewed your draft report and GitHub deliverables before final submission. Identify each reviewer by name, specify the feedback they provided (including which section, prototype, calculation, or file they reviewed), and explain what you changed in response. You may also acknowledge constructive suggestions you did not adopt, with a brief reason. Keep this professional and concise; do not include grading information.*
