@@ -12,7 +12,7 @@ DROP TABLE Metrics CASCADE CONSTRAINTS;
 
 CREATE TABLE Metrics(
     metric_type varchar2(16),
-    metric_val number(6,2),
+    metric_val float,
     updated date,
     primary key (metric_type)
 );
@@ -37,7 +37,7 @@ DROP TABLE Employee CASCADE CONSTRAINTS;
 
 CREATE TABLE Employee(
     emp_id varchar2(6),
-    name varchar2(20),
+    name varchar2(60),
     primary key (emp_id)
 );
 
@@ -57,11 +57,16 @@ CREATE TABLE Audit(
     raw_landfill float,
     raw_recycling float,
     raw_compost float,
-    perc_vol_L float,
-    perc_vol_R float,
-    perc_vol_C float,
+    pct_vol_L float,
+    pct_vol_R float,
+    pct_vol_C float,
+    plast_found_raw float,
+    cardb_found_raw float,
+    glass_found_raw float,
+    paper_found_raw float,
+    metal_found_raw float,
     most_common_item varchar2(10),
-    reccomendation varchar2(100),
+    is_synthetic boolean, 
     primary key (audit_id),
     foreign key (emp_id) references Employee (emp_id),
     foreign key (loc) references Location (shorthand)
