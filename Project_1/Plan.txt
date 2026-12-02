@@ -1,213 +1,231 @@
 ﻿THE WISE ONES
 
+PROJECT OVERVIEW
+  Client Problem: Identify where campus waste comes from and determine waste-generation trends
 
-Client problem + additional focus: Where does the trash come from (trends)
+  Additional waste categorization: CO2 Emission (lbs)
 
+  Audit location: Facilities Management (FM)
 
-Tentative waste-audit location: Facilities Management
+  Audit Type: Landfill
 
-
-Tentative type of waste audit: Landfill
+  Estimated Sample Size: 64 observations
+    Actual: 2
+    Simulated: 62
 
 
 Deliverables:
-Relational Database Prototype
-Spreadsheet Prototype
-Storage System Evaluation
-Financial Impact Metric
-Environmental Impact Metric
-Data-Collection Recommendation
-* what variables should be collected
-   * how to define and record
-* how much data to collect
-* where/when data should be collected
-Additional client problem
+- Relational Database Prototype
+- Spreadsheet Prototype
+- Storage System Evaluation
+- Financial Impact Metric
+- Environmental Impact Metric
+- Data-Collection Recommendation
+- additional client problem
+- Quarto Report
+- Final Report
+- Sample Size calculation
 
+DATA COLLECTION 
 
-Final Report
+Variables:
+- Audit ID
+- Date
+- Location
+- Landfill Weight
+- Recycling Weight
+- Compost Weight
+- Material Categories
+- Most Common Item
+- Total Weight
 
+Waste Categories:
+- Landfill
+- Recycling
+- Compost
+- Hazardous Waste
 
-Estimated Sample Size: 64 samples in both groups (assuming 2 sample t-test)
+Unit of Observation:
+Bag or bin
+lbs pounds
 
+Research Question:
+Where does campus waste come from, and what trends can be identified?
 
-Team Roles:
+Additional Client Problem:
+Special waste categorization.
+
+Significance:
+If the client knows what waste is being generated and where it originates, they can better identify sources of contamination and improve waste-management practices.
+
+Proposed Feature:
+Include a "Most Common Item" field in the audit dataset.
+
+SCOPE 
+
+- Waste characterization
+- Source identification
+- Database design
+- Spreadsheet design
+- Impact metrics
+- Storage evaluation
+- Special waste categorization
+
+Out of Scope:
+- Social impacts
+
+TEAM ROLES:
   Project Manager: Jimmy Wee Sit
-    Job Duties: 
+    Responsibilities:
       * Assist with duties as needed
       * Communication
       * Schedule meetings
       * Outline of project
       * Second line of Quality assurance
-        Deliverables assigned to this person:
-          * Make sure project is understood and comprehensible 
-          * Turn in assignments
-          * Due dates
+    Deliverables:
+      * Spreadsheet Prototype
+      * Reports
+      * Project Submission
 
 
   Technical Lead: Strawberry
-    Job Duties: 
+    Responsibilities: 
       * Lead design of relational database schema and spreadsheet
       * Coordinate construction of relational schema and spreadsheet
-    Deliverables assigned to this person:
-      * Database Prototypes
+    Deliverables:
+      * Database prototypes
+      * Sample Size calculations
 
 
   Quality Assurance: Roxy
-    Job Duties:
+    Responsibilities:
       * Verifying datasets
       * making sure models are accurate
       * ensuring there are no errors
       * data validation
       * model training and validation
-    Deliverables assigned to this person: 
+    Deliverables: 
       * data collection recommendation
       * additional client problem
+      * Spreadsheet Visualizations
 
 
   Domain Expert: Chase
-    Job Duties: 
+    Responsibilities: 
       * Background research into client problem and university standing/ goals on waste
       * Identify information needed to develop database
       * spreadsheet
       * impact metrics. 
-      *Basically research/gather any information the team needs to successfully solve the clients problem and create a consolidated research record. 
-      * Schedule and meet with necessary parties, record notes.
-    Deliverables assigned to this person: 
+      * Research/gather any information the team needs to successfully solve the clients problem and create a consolidated research record. 
+      * Schedule and meet with necessary parties.
+    Deliverables: 
       * Financial and Environmental metrics
+      * Final Report
 
 
-Shared Work:
+PROJECT PROCESS
 
+1. Sample Size Calculation
+- Determine desired sample size for analysis
+- Estimate approximately 64 observations
+- Define unit of observation (bag or bin)
 
-What client problem or need will your team investigate in addition to the required deliverables?
-Special waste categorization. 
+2. Research Metrics and Variables
+- Research campus waste-management goals
+- Research financial impact measures
+- Research environmental impact measures
+- Identify required variables for collection
+- Define waste categories
 
+3. Data Collection
+- Conduct waste audits at Facilities Management
+- Record landfill, recycling, compost, and hazardous waste
+- Record most common waste items
+- Record weight and volume information
 
-Significance of reducing campus waste:
-If the client knows what specific waste is there, they can identify the source of it. 
+4. Spreadsheet Prototype Development
+- Design spreadsheet structure
+- Create data-entry fields
+- Test calculations and metrics
+- Validate collected data
 
+5. Relational Database Creation
+- Design database schema
+- Create entity relationships
+- Implement location, employee, and audit tables
+- Test database functionality
 
-What waste-audit data, campus information, or prototype feature could help your team investigate this problem?
-We can make a column for most common waste found in the audit. 
+6. Query Development
+- Create queries for waste trends
+- Analyze waste by location
+- Analyze waste composition
+- Investigate special waste categories
+- Generate summary statistics
 
+7. Report Generation
+- Evaluate storage-system alternatives
+- Calculate financial impact metrics
+- Calculate environmental impact metrics
+- Develop data-collection recommendations
+- Address additional client problem
+- Compile final report
 
-What does your team expect to address during the next three weeks?
-Week 1: design database and Storage
-Week 2: Actual Data collection
-Week 3: refinements and reports
+PROCESS DEPENDENCIES
 
+Sample Size Calculation
+→ Research Metrics and Variables
+→ Data Collection
+→ Spreadsheet Prototype
+→ Database Creation
+→ Query Development
+→ Reports and Recommendations
+→ Final Report
 
-What related issues are outside the scope of this project?
-Social impacts
-
-
-Audit Location:
-Why this location? Art supplies are specialized items that could be identified easier.
-What is included within the physical boundary of this location
-Who controls or manages the location? Morgan King
-What access or permission will the team need? Access to the dumpsters 
-
-
-Audit Type: 
-What waste stream, source, or activity will your team examine? Dumpsters and trashcans
-What will the team observe, sort, count, weigh, or otherwise measure? Trash
-
-
-What will be the unit of observation? Examples include a bag, bin, collection, station, building day, event, or individual item. 
-Bag or bin
-What waste categories will need to be recorded?
-Landfill, compost, recyclable, hazardous waste 
-What timing, frequency, or number of audit occasions are you currently considering? 2-3x same location
-
-
-
-
-Relational Database Prototype:
-Work required:
-Primary owner: Strawberry
-Supporting team members: Chase, Roxy
-
-
-Spreadsheet Prototype:
-Work required: wait till Database designed
-Primary owner: Jimmy
-Supporting team members: Roxy, Strawberry
-
-
-Storage-System Evaluation:
-Work required:
-Primary owner: Roxy
-Supporting team members: Chase, Strawberry, Jimmy
-
-
-Financial Impact metric: How much does it cost to move waste 
-Work required:
-Primary owner: Chase
-Supporting team members: Jimmy
-
-
-Environmental Impact metric:
-Work required:
-Primary owner: Chase
-Supporting team members: Jimmy
-
-
-Data Collection Recommendation (methodology):
-Work required:
-Primary owner: Roxylynn
-Supporting team members: Chase
-
+PROJECT ASSUMPTIONS AND METHODOLOGY
 
 Additional Client Problem:
-Work required:
-Primary owner: Roxylynn
-Supporting team members: Strawberry
+Special waste categorization.
 
+Why is this important?
+If the client knows what specific waste is present, they can better identify the sources of contamination and waste generation.
 
+What data could help investigate this problem?
+A "Most Common Item" field was included in the audit dataset to identify recurring waste patterns and potential sources. 
+However, because only two physical audits were conducted, the team was unable to collect enough observations to confidently determine 
+which items were consitently the most common.
 
+Audit Location:
+Facilities Management
 
-Final report:
-Work required:
-Primary owner: Jimmy
-Supporting team members: Chase, Roxy, Strawberry
+Why this location?
+A field trip was planned to do waste audits on.
 
+Who manages the location?
+Morgan King
 
+Required Access:
+Access to dumpsters and waste collection areas.
 
+Audit Type:
+Landfill waste audit
 
-Three Week Timeline:
+What will be measured?
+- Landfill waste weight
+- Recycling waste weight
+- Compost waste weight
+- Hazardous waste occurrences
+- Material composition
+- Most common item found
 
+Unit of Observation:
+Bag or bin
 
-Week 1: Scope and Design
-* confirm audit location and type
-* identify special focus
-* identify the variables required
-* draft relational database schema/spreadsheet
-* select preliminary financial and environmental impact metrics
-* identify missing data, permissions, costs, or conversion factors
-* Background research on client problem
+What categories will be recorded?
+- Landfill
+- Recycling
+- Compost
+- Hazardous Waste
 
-
-Week 2: Builds, Tests, Collect data
-* Build database/spreadsheet prototypes
-* enter/generate enough data to test systems
-* develop impact calculations
-* gather evidence related to the special focus
-* begin documenting design decisions and limitations
-
-
-Week 3: Evaluate and Report
-* Evaluate the 2 storage systems
-* Select and justify evaluation criteria
-* complete impact examples
-* finalize the data-collection methodology
-* complete the analysis related to the special focus
-* integrate work into report
-* check integrations
-* review everything
-
-
-Dependencies:
-What tasks cannot begin until another task, decision, permission, or data source is complete?
-
-
-Background Research → Variables/Metrics → Database Design → Data Collection → Reports → Final Report
+Out-of-Scope Issues:
+- Social impacts
+- Behavioral studies
