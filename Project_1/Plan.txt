@@ -1,0 +1,231 @@
+﻿THE WISE ONES
+
+PROJECT OVERVIEW
+  Client Problem: Identify where campus waste comes from and determine waste-generation trends
+
+  Additional waste categorization: CO2 Emission (lbs)
+
+  Audit location: Facilities Management (FM)
+
+  Audit Type: Landfill
+
+  Estimated Sample Size: 64 observations
+    Actual: 2
+    Simulated: 62
+
+
+Deliverables:
+- Relational Database Prototype
+- Spreadsheet Prototype
+- Storage System Evaluation
+- Financial Impact Metric
+- Environmental Impact Metric
+- Data-Collection Recommendation
+- additional client problem
+- Quarto Report
+- Final Report
+- Sample Size calculation
+
+DATA COLLECTION 
+
+Variables:
+- Audit ID
+- Date
+- Location
+- Landfill Weight
+- Recycling Weight
+- Compost Weight
+- Material Categories
+- Most Common Item
+- Total Weight
+
+Waste Categories:
+- Landfill
+- Recycling
+- Compost
+- Hazardous Waste
+
+Unit of Observation:
+Bag or bin
+lbs pounds
+
+Research Question:
+Where does campus waste come from, and what trends can be identified?
+
+Additional Client Problem:
+Special waste categorization.
+
+Significance:
+If the client knows what waste is being generated and where it originates, they can better identify sources of contamination and improve waste-management practices.
+
+Proposed Feature:
+Include a "Most Common Item" field in the audit dataset.
+
+SCOPE 
+
+- Waste characterization
+- Source identification
+- Database design
+- Spreadsheet design
+- Impact metrics
+- Storage evaluation
+- Special waste categorization
+
+Out of Scope:
+- Social impacts
+
+TEAM ROLES:
+  Project Manager: Jimmy Wee Sit
+    Responsibilities:
+      * Assist with duties as needed
+      * Communication
+      * Schedule meetings
+      * Outline of project
+      * Second line of Quality assurance
+    Deliverables:
+      * Spreadsheet Prototype
+      * Reports
+      * Project Submission
+
+
+  Technical Lead: Strawberry
+    Responsibilities: 
+      * Lead design of relational database schema and spreadsheet
+      * Coordinate construction of relational schema and spreadsheet
+    Deliverables:
+      * Database prototypes
+      * Sample Size calculations
+
+
+  Quality Assurance: Roxy
+    Responsibilities:
+      * Verifying datasets
+      * making sure models are accurate
+      * ensuring there are no errors
+      * data validation
+      * model training and validation
+    Deliverables: 
+      * data collection recommendation
+      * additional client problem
+      * Spreadsheet Visualizations
+
+
+  Domain Expert: Chase
+    Responsibilities: 
+      * Background research into client problem and university standing/ goals on waste
+      * Identify information needed to develop database
+      * spreadsheet
+      * impact metrics. 
+      * Research/gather any information the team needs to successfully solve the clients problem and create a consolidated research record. 
+      * Schedule and meet with necessary parties.
+    Deliverables: 
+      * Financial and Environmental metrics
+      * Final Report
+
+
+PROJECT PROCESS
+
+1. Sample Size Calculation
+- Determine desired sample size for analysis
+- Estimate approximately 64 observations
+- Define unit of observation (bag or bin)
+
+2. Research Metrics and Variables
+- Research campus waste-management goals
+- Research financial impact measures
+- Research environmental impact measures
+- Identify required variables for collection
+- Define waste categories
+
+3. Data Collection
+- Conduct waste audits at Facilities Management
+- Record landfill, recycling, compost, and hazardous waste
+- Record most common waste items
+- Record weight and volume information
+
+4. Spreadsheet Prototype Development
+- Design spreadsheet structure
+- Create data-entry fields
+- Test calculations and metrics
+- Validate collected data
+
+5. Relational Database Creation
+- Design database schema
+- Create entity relationships
+- Implement location, employee, and audit tables
+- Test database functionality
+
+6. Query Development
+- Create queries for waste trends
+- Analyze waste by location
+- Analyze waste composition
+- Investigate special waste categories
+- Generate summary statistics
+
+7. Report Generation
+- Evaluate storage-system alternatives
+- Calculate financial impact metrics
+- Calculate environmental impact metrics
+- Develop data-collection recommendations
+- Address additional client problem
+- Compile final report
+
+PROCESS DEPENDENCIES
+
+Sample Size Calculation
+→ Research Metrics and Variables
+→ Data Collection
+→ Spreadsheet Prototype
+→ Database Creation
+→ Query Development
+→ Reports and Recommendations
+→ Final Report
+
+PROJECT ASSUMPTIONS AND METHODOLOGY
+
+Additional Client Problem:
+Special waste categorization.
+
+Why is this important?
+If the client knows what specific waste is present, they can better identify the sources of contamination and waste generation.
+
+What data could help investigate this problem?
+A "Most Common Item" field was included in the audit dataset to identify recurring waste patterns and potential sources. 
+However, because only two physical audits were conducted, the team was unable to collect enough observations to confidently determine 
+which items were consitently the most common.
+
+Audit Location:
+Facilities Management
+
+Why this location?
+A field trip was planned to do waste audits on.
+
+Who manages the location?
+Morgan King
+
+Required Access:
+Access to dumpsters and waste collection areas.
+
+Audit Type:
+Landfill waste audit
+
+What will be measured?
+- Landfill waste weight
+- Recycling waste weight
+- Compost waste weight
+- Hazardous waste occurrences
+- Material composition
+- Most common item found
+
+Unit of Observation:
+Bag or bin
+
+What categories will be recorded?
+- Landfill
+- Recycling
+- Compost
+- Hazardous Waste
+
+Out-of-Scope Issues:
+- Social impacts
+- Behavioral studies
