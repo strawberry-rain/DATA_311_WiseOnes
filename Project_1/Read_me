@@ -11,20 +11,9 @@ Members: Jimmy Wee Sit, Strawberry Orr, Chase Ervin, Roxylynn Roach
 
 
 - Economic impact:
-    - Until we have accurate costs from the current contract, we'll estimate from the HWMA rates which CPH previously had a contract with in 2023.
-        - this report from 2023: https://hwma.specialdistrict.org/files/6d91235e2/11092023%2BHWMA%2BAgenda%2Band%2BPacket.pdf
-        claims HWMA accepted CPH as a client under the "franchise haul rate" for solid waste.
-            - we can use HWMA's current market rate as a rough estimate for waste costs on the assumption that the 
-            HWMA rates will be roughly competative with the current contract.
-            - Under the current rates:
-                -   solid waste: $194.08 per ton
-                    - https://hwma.specialdistrict.org/solid-waste#docaccess-e762c25a7affdc5de4ac53feea53292e (table 3)
-                - mixed recycling : $153.79 per ton
-                    - https://www.hwma.net/files/d2277ee74/HWMA%2BAgenda%2Band%2BPacket%2B07102025.pdf (table 9)
-                - Worm guy compost rate: unknown
-                    - best estimate I have is a mention of a $14000 contract with the Worm Guy + $80 to Recology per haul from 2017. 
-                    - https://thelumberjack.org/category/sections/news/page/43/?page=15& (ctrl + f "worm")
-            - Assumptions: CPH is currently contracted with HWMA. The mixed recycling rate is from last year (2025-26), not the current year, so it isn't wholly accurate.
-    - in total, economic impact is measured as:
-        - 0.09704(solid waste in lbs) + 0.076895(mixed recylcing in lbs) + unknown (compost in lbs)
-        - we can at least claim that disposing of recycling in the landfill is more costly
+    - As per Liz Whitchurch, the campus spends roughly $296,000 annually on landfill waste fees while recycling costs only $40,000 
+        and food waste costs $13,500 
+    - We may be interested in how much of the landfill waste fee is attributed to waste that is being 
+        disposed of into the landfill bins despite belonging in another bin (recycling, compost, etc)
+    - 296000 x (total_waste_lbs - landfill_lbs) / (total_waste_lbs)
+
