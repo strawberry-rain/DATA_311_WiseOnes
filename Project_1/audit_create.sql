@@ -66,6 +66,7 @@ CREATE TABLE Audit(
     paper_found_raw float,
     metal_found_raw float,
     most_common_item varchar2(10),
+    comments varchar2(200),
     is_synthetic boolean, 
     primary key (audit_id),
     foreign key (emp_id) references Employee (emp_id),
